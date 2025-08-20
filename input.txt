@@ -1,0 +1,5 @@
+Python is a versatile programming language.
+It's widely used in web development, data science, and automation.
+File handling is an essential skill for any programmer.
+Reading and writing files allows programs to persist data.
+This challenge demonstrates basic file operations in Python.

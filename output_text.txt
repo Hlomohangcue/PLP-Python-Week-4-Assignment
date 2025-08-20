@@ -1,0 +1,19 @@
+PROCESSED TEXT FILE
+==================================================
+Original file: input_text.txt
+Processed on: 2025-08-20 20:12:53
+==================================================
+
+01. WELCOME TO PYTHON FILE HANDLING!
+02. THIS IS A SAMPLE TEXT FILE FOR OUR ASSIGNMENT.
+03. PYTHON MAKES FILE OPERATIONS EASY AND EFFICIENT.
+04. WE CAN READ, WRITE, AND MODIFY FILES WITH SIMPLE COMMANDS.
+05. ERROR HANDLING ENSURES OUR PROGRAMS ARE ROBUST.
+06. FILE PROCESSING IS ESSENTIAL FOR DATA MANAGEMENT.
+07. LEARNING THESE SKILLS WILL MAKE YOU A BETTER PROGRAMMER.
+
+==================================================
+STATISTICS:
+Total lines: 7
+Total words: 54
+Average words per line: 7.7

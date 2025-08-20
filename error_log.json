@@ -1,0 +1,20 @@
+[
+  {
+    "timestamp": "2025-08-20T20:04:12.126739",
+    "error_type": "FileNotFoundError",
+    "filename": "nonexistent.txt",
+    "message": "File 'nonexistent.txt' does not exist"
+  },
+  {
+    "timestamp": "2025-08-20T20:04:12.127755",
+    "error_type": "FileNotFoundError",
+    "filename": "",
+    "message": "File '' does not exist"
+  },
+  {
+    "timestamp": "2025-08-20T20:04:12.128851",
+    "error_type": "InvalidFileError",
+    "filename": ".",
+    "message": "'.' is not a file"
+  }
+]

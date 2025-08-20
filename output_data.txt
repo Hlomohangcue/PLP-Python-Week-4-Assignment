@@ -1,0 +1,19 @@
+PROCESSED CSV DATA
+============================================================
+Original file: input_data.csv
+Processed on: 2025-08-20 20:12:53
+============================================================
+
+Name            Age   City         Occupation   Category  
+------------------------------------------------------------
+John Doe        28    New York     Engineer     Young     
+Alice Brown     29    Houston      Developer    Young     
+Jane Smith      34    Los Angeles  Designer     Middle    
+Charlie Davis   38    Phoenix      Analyst      Middle    
+Bob Johnson     45    Chicago      Manager      Senior    
+
+============================================================
+STATISTICS:
+Total records: 5
+Average age: 34.8
+Age distribution - Young: 2, Middle: 2, Senior: 1

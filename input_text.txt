@@ -1,0 +1,7 @@
+Welcome to Python File Handling!
+This is a sample text file for our assignment.
+Python makes file operations easy and efficient.
+We can read, write, and modify files with simple commands.
+Error handling ensures our programs are robust.
+File processing is essential for data management.
+Learning these skills will make you a better programmer.
